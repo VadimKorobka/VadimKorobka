@@ -7,8 +7,8 @@ I am a dedicated Front End Developer. The main thing in my life is development, 
 ## Contacts
 
 - [LinkedIn: in/vadim-korobka](https://www.linkedin.com/in/vadim-korobka/)
-- [Email: 34455@mail.ua](mailto://34455@mail.ua)
-- Skype: 34455@mail.ua
+- [Email: korobka.2001.2016@gmail.com](mailto://korobka.2001.2016@gmail.com)
+- Telegram: [@unrecog_izable](https://t.me/unrecog_izable)
 
 ## Experience
 
